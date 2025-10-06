@@ -1,0 +1,54 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+<body>
+<main>
+<h1>Engineering marvels in motion</h1>
+<p>The page below in a vivid way describes the engineering marvels by human since creation.</p>
+<section>
+<h2>Marvel in road engineering</h2>
+<p>Humans have yet again gone an extra mile in revolutionazing the transport world as in railways,Complex roads and most importantly air.</p>
+<iframe
+ src="https://youtu.be/WB5u-noMe_M?si=mlZp2mjiSdc5Kr75" 
+ title="road construction" 
+ width="500"
+ height="320"
+ allowfullscreen>
+</iframe>
+</section>
+<section>
+<h2>Marvel in Air Transport</h2>
+<p>Human history has witnessed the fastest and and the most advanced air systems in such a short lenght of time.There is no argument that USA has one of the best technological advancements in this field</p>
+<iframe
+src="https://youtube.com/shorts/GO39huKPV_w?si=IIS50KxWcdexR0pE"
+title="The B2 fighter"
+width="500"
+height="320"
+allowfullscreen>
+</iframe>
+</section>
+<section>
+<h2>Technological advancements in Marine Technology"</h2>
+<p>The human civilisation has also gone an extra mile to make sure that the waters are not left undiscovereed.Water transport and generally marine technology has pushed through.</p>
+<iframe
+src="https://youtube.com/shorts/6JoqakWK6cI?si=vUM2Cp6Xi0LGuKCP"
+title="marine Tech"
+width="600"
+height="350"
+allowfullscreen>
+</iframe>
+</section>
+</main>
+
+</body>
+
+</html>
+
+** end of index.html **
+
